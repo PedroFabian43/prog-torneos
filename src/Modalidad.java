@@ -1,0 +1,3 @@
+public enum Modalidad {
+    DUO_BATTLE_ROYALE, SQUAD_SHOOTER, TEAM_MOBA_5V5, SOLO_FIGHTING 
+}
