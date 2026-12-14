@@ -1,10 +1,17 @@
+import java.util.Scanner;
+
 public class App {
     public static void main(String[] args) throws Exception {
 
+        final String PETICION_NOMBRE = "Nombre: ";
+        final String PETICION_INTEGRANTES = "Número integrantes: ";
+        final String PETICION_DURACION = "Duración: ";
         Inscripcion ins;
         Inscripcion ins2;
         Inscripcion ins3;
         Inscripcion ins4;
+
+        Scanner sc = new Scanner(System.in);
 
         ins = new Inscripcion("Juan", Modalidad.DUO_BATTLE_ROYALE, 2, 3);
         System.out.println(ins.toString());
